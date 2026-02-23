@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina Jelly | Abyssal Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Space+Grotesk:wght@300;400;500;600&family=Inter:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/ui.css" />
+  </head>
+  <body>
+    <!-- 3D 渲染层 -->
+    <div id="webgl"></div>
+
+    <!-- 视觉增强层 -->
+    <div class="vignette-overlay"></div>
+    <div class="noise-overlay"></div>
+    <div class="light-overlay">
+      <div class="surface-light"></div>
+      <div class="submarine-light"></div>
+    </div>
+
+    <!-- 主布局容器 -->
+    <div class="app-container">
+      <!-- 顶部导航 -->
+      <nav class="site-nav">
+        <div class="brand-mark">
+          <span class="mark-dot"></span>
+          <span class="mark-text">LUMINA</span>
+        </div>
+        <div class="nav-links">
+          <a href="#" class="active">Experience</a>
+          <a href="#">About</a>
+        </div>
+      </nav>
+
+      <!-- 主要内容区域 -->
+      <main class="hero-section">
+        <div class="hero-text-wrapper">
+          <div class="overflow-hidden">
+            <p class="overline">Interactive WebGL Experience</p>
+          </div>
+          <div class="overflow-hidden">
+            <h1 class="hero-title">
+              <span class="line">Bioluminesc<span class="shimmer-text">ent</span></span>
+              <span class="line indent">Silen<span class="shimmer-text">ce</span></span>
+            </h1>
+          </div>
+          <div class="hero-footer">
+            <p class="hero-desc">
+              Dive into the eternal darkness where light becomes life. An atmospheric journey
+              through the depths of the digital ocean.
+            </p>
+            <button class="magnetic-btn">
+              <span id="explore-btn" class="btn-text">Enter the Void</span>
+              <div class="btn-fill"></div>
+            </button>
+          </div>
+        </div>
+      </main>
+
+      <!-- 侧边数据流 (装饰性) -->
+      <aside class="sidebar-data">
+        <div class="data-group">
+          <span class="label">Depth</span>
+          <span class="value counter">2,543m</span>
+        </div>
+        <div class="data-group">
+          <span class="label">Pressure</span>
+          <span class="value">254 ATM</span>
+        </div>
+        <div class="data-group">
+          <span class="label">Coordinates</span>
+          <span class="value">45.9°N, 12.4°W</span>
+        </div>
+      </aside>
+
+      <!-- 底部栏 -->
+      <footer class="site-footer">
+        <div class="sound-control">
+          <div class="equalizer"><span></span><span></span><span></span><span></span></div>
+          <span class="track-name">Deep Blue Soundscape</span>
+        </div>
+
+        <div class="social-minimal">
+          <a href="https://github.com/ASouthernCat" target="_blank" class="hover-link">GH</a>
+          <span class="separator">/</span>
+          <a href="https://space.bilibili.com/480493680" target="_blank" class="hover-link">BL</a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- loader -->
+    <div class="loader">
+      <div class="loading-bar"></div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
