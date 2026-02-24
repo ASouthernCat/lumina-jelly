@@ -14,7 +14,7 @@ import { Easing, Tween, update as tweenUpdate } from 'three/examples/jsm/libs/tw
 const CAMERA_PRESETS = {
   desktop: {
     position: new THREE.Vector3(-3.403, -1.595, 4.234),
-    target: new THREE.Vector3(-1.339, -0.649, -0.769),
+    target: new THREE.Vector3(-1.239, -0.649, -0.769),
     focus: {
       position: new THREE.Vector3(-4.235, 0.804, -1.63),
       target: new THREE.Vector3(-0.4210603585106443, -0.7309204064734324, -0.18454361581654416),

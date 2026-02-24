@@ -41,14 +41,14 @@ export class Postprocessing {
     this.renderer = renderer
 
     const {
-      bloomStrength = 0.3,
-      bloomRadius = 1.0,
+      bloomStrength = 0.32,
+      bloomRadius = 0.9,
       bloomThreshold = 0,
       vignetteStrength = 0.35,
       vignetteRadius = 0.18,
       vignetteSoftness = 0.75,
       diffusionStrength = 0.55,
-      diffusionRadius = 1.6,
+      diffusionRadius = 1.4,
     } = options
 
     this.composer = new EffectComposer(this.renderer)

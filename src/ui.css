@@ -150,7 +150,7 @@
   display: block;
   opacity: 0;
   transform: translateY(100%);
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .loaded .hero-title .line {
@@ -192,9 +192,9 @@
 
 .hero-footer {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   gap: 4rem;
-  margin-top: 2rem;
+  margin-top: 0.5rem;
   opacity: 0;
   transition: gap 0.5s var(--ease-out-expo);
 }
@@ -206,10 +206,10 @@
 .hero-desc {
   font-family: var(--font-body);
   color: var(--text-secondary);
-  font-size: 1rem;
+  font-size: 0.85rem;
   line-height: 1.6;
   max-width: 320px;
-  max-height: 100px;
+  max-height: 80px;
   border-left: 1px solid rgba(255, 255, 255, 0.2);
   padding-left: 1.5rem;
   overflow: hidden;
@@ -222,8 +222,8 @@
   background: none;
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 50%;
-  width: 120px;
-  height: 120px;
+  width: 100px;
+  height: 100px;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -239,7 +239,7 @@
   z-index: 2;
   font-family: var(--font-ui);
   text-transform: uppercase;
-  font-size: 0.75rem;
+  font-size: 0.55rem;
   letter-spacing: 0.15em;
   color: #fff;
 }
@@ -524,6 +524,7 @@
   }
 
   .hero-footer {
+    align-items: flex-end;
     flex-direction: column;
     gap: 2rem;
     margin-top: 1rem;
@@ -533,6 +534,10 @@
     width: 100%;
     height: 50px;
     border-radius: 25px;
+  }
+
+  .magnetic-btn .btn-text {
+    font-size: 0.75rem;
   }
 
   .explore-mode .magnetic-btn {
@@ -546,6 +551,10 @@
   .explore-mode .hero-footer {
     gap: 0;
     width: calc(100vw - var(--margin-page) * 2);
+  }
+
+  .explore-mode .btn-text {
+    font-size: 1.2rem;
   }
 
   .btn-fill {

@@ -77,14 +77,14 @@ export class DeepSeaEnvironment {
       uVisibilityRadius: { value: options.visibilityRadius ?? 4.5 },
       uVisibilityFalloff: { value: options.visibilityFalloff ?? 10.0 },
       uScatterColor: { value: new THREE.Color('#143463') },
-      uScatterStrength: { value: 0.8 },
+      uScatterStrength: { value: 0.68 },
       uTopLightStrength: { value: 0.65 },
       uTopLightHeight: { value: -35 },
       uTopLightSoftness: { value: 60.0 },
     }
 
     this.particlesEnabled = options.particlesEnabled ?? true
-    this.particleCount = options.particleCount ?? 420
+    this.particleCount = options.particleCount ?? 380
     this.particleSize = options.particleSize ?? 12
     this.glowParticleRatio = options.glowParticleRatio ?? 0.3
     this.glowStrength = options.glowStrength ?? 3.8
